@@ -34,14 +34,19 @@ The package is inspired by and draws on two apps:
 
 ### Subjects
 
-Subjects are the entities you're making arguments about.  They could be people, places or events, for example.  In a `CA` project, they are represented by files in a special `topics` folder.  These are just plain-text files; file names as identifiers for linking (but probably permit YAML configuration of a URN for the subject).  You can discuss the subject identified by the 
+Subjects are the entities you're making arguments about.  They could be people, places or events, for example.  In a `CA` project, each subject is represented by a file in the special `topics` folder.  File names are used as identifiers for linking (but `CA` will permit YAML configuration of a URN for the subject).  You can discuss the subject identified by the 
 
 
 ### Sources
+
+Sources are scholarly resources identified by URNs.
 
 ### Claims
 
 Claims have a fixed, limited vocabulary linking subject and source.  This works well for the requirements of genealogy where at least a core set of types of claims (birth or death date, place of birth or death, etc.) can be readily identified.
 
-The
+This implies that in formalizing a scholarly argument, you need to define a vocabulary (typology) of claims for the domain you're working in.
+
+For the first application of `CA`, I will use a vocabulary for arguments about chronology that was developed by students in successive offerings of my Holy Cross course "Archaeology and Time."
+
 
