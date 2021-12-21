@@ -45,8 +45,7 @@ Sources are scholarly resources identified by URNs.
 
 Claims have a fixed, limited vocabulary linking subject and source.  This works well for the requirements of genealogy where at least a core set of types of claims (birth or death date, place of birth or death, etc.) can be readily identified.
 
-This implies that in formalizing a scholarly argument, you need to define a vocabulary (typology) of claims for the domain you're working in.
+This implies that in formalizing a scholarly argument, you need to define a vocabulary (typology) of claims for the domain you're working in.  For the first application of `CA`, I will document and apply a vocabulary for arguments about chronology that was developed by students in successive offerings of my Holy Cross course "Archaeology and Time."
 
-For the first application of `CA`, I will use a vocabulary for arguments about chronology that was developed by students in successive offerings of my Holy Cross course "Archaeology and Time."
-
+Claims are expressed using tags beginning with the pound sign `#`.  These are also recognized in Obsidian, and can be used in Obsidian both for automating searching your network of files, and for visual highlighting of graph visualizations (e.g., with [the Juggl plugin](https://juggl.io/Juggl) for Obsidian).
 
