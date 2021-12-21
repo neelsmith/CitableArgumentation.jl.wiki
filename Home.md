@@ -15,7 +15,7 @@ One subfolder named `topics` is special: all files in it identify a single topic
 
 ## Models
 
-Two inspirations:
+The package is inspired by and draws on two apps:
 
 1. [Evidentia](https://evidentiasoftware.com)'s formalization of arguments about genealogical research
 2. [Obsidian](https://obsidian.md)'s network using simple links in markdown
@@ -25,7 +25,7 @@ Two inspirations:
 
 ## Taxonomy of argumentation
 
-`CitableArgumentation` takes from Evidentia the scheme of:
+`CitableArgumentation` allows you to create a network of content in markdown that you can use with any markdown-aware application (include Obsidian).  It takes from Evidentia the scheme for formalizing claims consisting of:
 
 - subjects
 - sources
@@ -34,7 +34,7 @@ Two inspirations:
 
 ### Subjects
 
-Subjects are the entities you're making arguments about.  They could be people, places or events, for example.  In a `CA` project (below), they are represented by files in a special `topics` folder.  These are just plain-text files; file names as identifiers for linking (but probably permit YAML configuration of a URN for the subject).  You can discuss the subject identified by the 
+Subjects are the entities you're making arguments about.  They could be people, places or events, for example.  In a `CA` project, they are represented by files in a special `topics` folder.  These are just plain-text files; file names as identifiers for linking (but probably permit YAML configuration of a URN for the subject).  You can discuss the subject identified by the 
 
 
 ### Sources
