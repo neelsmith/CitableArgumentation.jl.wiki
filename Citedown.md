@@ -1,0 +1,1 @@
+Since all files in a `CA` project are just markdown files, you can also write them in citedown (that is, markdown supporting links to URNs identifying scholarly resources), and use [this Julia package](https://github.com/neelsmith/CiteDown.jl) to convert citedown files to standard markdown with links resolved to URLs.
